@@ -97,20 +97,13 @@ A Nigerian data and airtime platform designed to make connectivity services acce
 <a href="https://github.com/melodexs/Melodexs-Connect"><img src="https://img.shields.io/badge/View-Repository-0251B0?style=for-the-badge&logo=github&logoColor=white" alt="Open the MELODEXS CONNECT repository on GitHub" /></a>
 <a href="https://melodexs-connect.onrender.com"><img src="https://img.shields.io/badge/Live-Platform-D1FF42?style=for-the-badge&logo=render&logoColor=0251B0" alt="Visit the live MELODEXS CONNECT platform" /></a>
 
-### 2. [MDEXS Flow](https://github.com/melodexs/MDEXS-flow)
-
-An offline-first music player with local audio import and playback, built around a SQLite-backed library and a FastAPI backend.
-
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-### 3. [CampusFlow](https://github.com/melodexs/campus_flow)
+### 2. [CampusFlow](https://github.com/melodexs/campus_flow)
 
 A campus helpdesk ticketing system for raising and tracking support tickets, with a tested storage and validation layer.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)
 
-### 4. [joseph-rag-bot](https://github.com/melodexs/joseph-rag-bot)
+### 3. [joseph-rag-bot](https://github.com/melodexs/joseph-rag-bot)
 
 Retrieval-augmented generation (RAG) chatbot experiments.
 
